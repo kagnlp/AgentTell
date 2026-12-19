@@ -153,6 +153,6 @@ If you use AgentTell in your research, please consider citing our paper:
   author    = {Shahriar, Asif and Rahman, Md Nafiu and Ahmed, Sadif and Sadeque, Farig and Parvez, Md Rizwan},
   booktitle = {The Fifteenth International Conference on Learning Representations},
   year      = {2027},
-  url       = {https://openreview.net/forum?id=YQeWgbsnPt}
+  url       = {https://arxiv.org/abs/2609.32915}
 }
 ```
