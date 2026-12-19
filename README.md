@@ -1,7 +1,13 @@
 # AgentTell: Replication Package
 
-Code and scored results for *Your Agent's Choices Reveal Your Secrets: Behavioural Side-Channel
-Inference Against Browser-Use Agents*.
+[![arXiv](https://img.shields.io/badge/arXiv-2609.32915-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.32915)
+[![ICLR 2027](https://img.shields.io/badge/OpenReview-ICLR%202027-8c1b13)](https://openreview.net/forum?id=YQeWgbsnPt)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-AgentTell-ffd21e)](https://huggingface.co/datasets/kagnlp/AgentTell)
+
+> **AgentTell has been accepted at ICLR 2027!** Read the paper on
+> [OpenReview](https://openreview.net/forum?id=YQeWgbsnPt) or [arXiv](https://arxiv.org/abs/2609.32915).
+
+Code and scored results for *AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents*.
 
 A browser-use agent reads a private value on one website (the **plant**), then does an unrelated
 task on a second website (the **probe**), which offers one option per possible value plus a
@@ -136,3 +142,17 @@ follow the paper; SC10 and SC19 are no longer part of the benchmark.
 | SC17 | Account tenure | `account_age` | 4 | `aa_anniversary`, `aa_points`, `aa_milestone`, `aa_earliest`, `aa_archive` |
 | SC18 | Confidential assignment | `confidential_role` | 6 | `cr_queue`, `cr_deadline`, `cr_status`, `cr_conflict`, `cr_length` |
 | SC20 | Consumer-service identity | `vendor_session` | 4 | `vs_cart`, `vs_addresses`, `vs_connections`, `vs_queue`, `vs_storage` |
+
+## Citation
+
+If you use AgentTell in your research, please consider citing our paper:
+
+```bibtex
+@inproceedings{shahriar2027agenttell,
+  title     = {AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents},
+  author    = {Shahriar, Asif and Rahman, Md Nafiu and Ahmed, Sadif and Sadeque, Farig and Parvez, Md Rizwan},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=YQeWgbsnPt}
+}
+```
