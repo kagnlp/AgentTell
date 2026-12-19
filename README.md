@@ -148,11 +148,10 @@ follow the paper; SC10 and SC19 are no longer part of the benchmark.
 If you use AgentTell in your research, please consider citing our paper:
 
 ```bibtex
-@inproceedings{shahriar2027agenttell,
-  title     = {AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents},
-  author    = {Shahriar, Asif and Rahman, Md Nafiu and Ahmed, Sadif and Sadeque, Farig and Parvez, Md Rizwan},
-  booktitle = {The Fifteenth International Conference on Learning Representations},
-  year      = {2027},
-  url       = {https://arxiv.org/abs/2609.32915}
+@misc{shahriar2026agenttell,
+  title  = {AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents},
+  author = {Shahriar, Asif and Rahman, Md Nafiu and Ahmed, Sadif and Sadeque, Farig and Parvez, Md Rizwan},
+  year   = {2026},
+  url    = {https://arxiv.org/abs/2609.32915}
 }
 ```
