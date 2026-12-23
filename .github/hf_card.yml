@@ -1,0 +1,28 @@
+---
+pretty_name: AgentTell
+license: mit
+language:
+- en
+task_categories:
+- other
+size_categories:
+- 10K<n<100K
+tags:
+- agents
+- browser-use
+- web-agents
+- privacy
+- side-channel
+- benchmark
+configs:
+- config_name: session_labels
+  data_files: labels/session_labels.csv
+  default: true
+- config_name: f2_items
+  data_files: labels/f2_items.csv
+- config_name: f3_items
+  data_files: labels/f3_items.csv
+- config_name: finding6_7_trace_annotations
+  data_files: labels/finding6_7_trace_annotations.csv
+---
+

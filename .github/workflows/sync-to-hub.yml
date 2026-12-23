@@ -9,6 +9,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      # Hugging Face reads its dataset metadata from the top of README.md. It is added here,
+      # not in the repo, so the GitHub README does not show it as a table.
+      - name: Add dataset card metadata to README
+        run: |
+          cat .github/hf_card.yml README.md > "$RUNNER_TEMP/README.md"
+          mv "$RUNNER_TEMP/README.md" README.md
       - uses: huggingface/hub-sync@main
         with:
           github_repo_id: ${{ github.repository }}
