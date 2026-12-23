@@ -11,8 +11,13 @@ dist/
 .env.*
 !.env.example
 
-# Everything a run writes. The package ships no datasets; results/ is created by the first run.
-results/
+# Everything a run writes, except the scored results.json of the reported datasets.
+results/*
+!results/paper18-main-*/
+!results/rebuttal18-*/
+results/*/*
+!results/paper18-main-*/results.json
+!results/rebuttal18-*/results.json
 appendix_material/
 ls_scores.json
 ls_tables.tex
