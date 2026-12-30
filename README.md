@@ -1,7 +1,7 @@
 # AgentTell: Replication Package
 
 [![arXiv](https://img.shields.io/badge/arXiv-2609.32915-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.32915)
-[![ICLR 2027](https://img.shields.io/badge/OpenReview-ICLR%202027-8c1b13)](https://openreview.net/forum?id=YQeWgbsnPt)
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-228B22.svg)]
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-AgentTell-ffd21e)](https://huggingface.co/datasets/kagnlp/AgentTell)
 
 > **AgentTell has been accepted at ICLR 2027!** Read the paper on
